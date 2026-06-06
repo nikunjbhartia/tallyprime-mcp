@@ -8,6 +8,7 @@
 ;; Returns : Logical - Yes if deletion is attempted successfully, No otherwise.
 ;;----------------------------------------------------------------------------------------------------
 
+[Function: TDCFDeleteVoucherByID]
     Parameter : pVoucherMasterID : String
     Returns   : Logical
     Variable  : WasDeleted : Logical
@@ -46,6 +47,7 @@
 ;; Returns : Logical - Yes if modification is attempted successfully, No otherwise.
 ;;----------------------------------------------------------------------------------------------------
 
+[Function: TDCFCancelVoucherByID]
     Parameter : pVoucherMasterID : String
     Returns   : Logical
     Variable  : IsSuccess : Logical
@@ -67,6 +69,6 @@
     130 : ELSE
     140 :     LOG : "TDCFCancelVoucherByID: Cancellation for MasterID " + ##pVoucherMasterID + " reported failure."
     150 : ENDIF
-    160 : RETURN : ##IsSuccesss
+    160 : RETURN : ##IsSuccess
 
 ;;---------------------------------------------------------------------------------------------------

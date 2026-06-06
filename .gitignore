@@ -1,3 +1,33 @@
-/CoreAPI/__pycache__
+# Python Virtual Environments
+venv/
+.venv/
+tally-agent/mcp/venv/
+
+# Python Caches & Metadata
+__pycache__/
 *.pyc
-*.pyx
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+tally_integration.egg-info/
+.eggs/
+build/
+dist/
+
+# Pytest, Coverage, and Linting
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Tally Exports (PDFs and temporary reports)
+tally-agent/mcp/tally_exports/
+tally_exports/
+*.pdf
+
+# OS Specific
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+db.json
